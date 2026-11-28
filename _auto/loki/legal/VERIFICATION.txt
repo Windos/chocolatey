@@ -9,14 +9,14 @@ https://github.com/grafana/loki/releases
 It can be verified by:
 
 1. Downloading the release zip from:
-   url: https://github.com/grafana/loki/releases/download/v3.7.10/loki-windows-amd64.exe.zip
+   url: https://github.com/grafana/loki/releases/download/v3.7.11/loki-windows-amd64.exe.zip
 
 2. Getting the zip's checksum, for example with PowerShell:
    Get-FileHash -Path <downloaded file> -Algorithm SHA256
 
 3. Comparing it to the checksum below:
    checksum type: sha256
-   checksum: 7e3ae97518b290cbcaf9dc359af00e9d0a541333fe131fe7ce3056197306bfaf
+   checksum: 25614f6ac51ffc596a699a77a37ebf6a814587565ea23eb2d4c49e3b7a71efbb
 
 4. Extracting loki-windows-amd64.exe from the zip and comparing it to the
    file in this package's tools folder.
