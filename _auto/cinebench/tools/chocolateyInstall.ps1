@@ -4,9 +4,9 @@ $referer     = 'https://www.maxon.net/en/downloads/cinebench-downloads'
 $desktopPath = [System.Environment]::GetFolderPath('Desktop')
 
 $url64         = 'https://mx-app-blob-prod.maxon.net/mx-package-production/website/windows/maxon/cinebench/Cinebench2026_win_x86_64.zip'
-$checksum64    = '199b2f5eeb663cf94455dda02041f1a4426e80423d45b4beeda6a1a6184a6bb6'
+$checksum64    = '8e5a0d7e15076246ce1699aed9b85d7a87f410727def83e2cc6be15ce4d27bd5'
 $urlArm64      = 'https://mx-app-blob-prod.maxon.net/mx-package-production/website/windows/maxon/cinebench/Cinebench2026_win_arm64.zip'
-$checksumArm64 = '58bf445bc1fd2857c2285a521cc5ec9476aa49039b59a6428a4a1aa6d4b08599'
+$checksumArm64 = '7ecae11b00fd265893eef2e9f1b21acc9a518ab17632a63bf57bfd4845eefee5'
 
 # Ask WMI for the processor's architecture (12 = ARM64), as the environment
 # variables report AMD64 to processes running under x64 emulation.
